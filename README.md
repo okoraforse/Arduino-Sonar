@@ -6,11 +6,11 @@ The Arduino-Sonar measures the distance between the sensor and any object in its
 
 ### Real World Applications
 The technology behind this project powers some of the most critical systems in the world:
-....* Automotive — parking sensors and collision avoidance in modern vehicles
-....* Robotics — obstacle detection and navigation for autonomous robots
-....* Industrial — object detection and proximity sensing on factory floors
-....* Marine — the same pulse-echo principle used in naval sonar systems
-....* Smart Home — occupancy detection and automated lighting systems
+* Automotive — parking sensors and collision avoidance in modern vehicles
+* Robotics — obstacle detection and navigation for autonomous robots
+* Industrial — object detection and proximity sensing on factory floors
+* Marine — the same pulse-echo principle used in naval sonar systems
+* Smart Home — occupancy detection and automated lighting systems
 
 ### How It Works
 A 40kHz ultrasonic pulse is fired and the return echo is timed. Distance is derived from:
@@ -24,8 +24,8 @@ To push accuracy further, the system compensates for temperature in real time us
 This ensures reliable readings regardless of environmental conditions.
 
 ### Components
-....* Arduino Uno/Nano
-....* HC-SR04 Ultrasonic Sensor
-....* Active Buzzer / LED
-....* DHT11 Temperature & Humidity Sensor
-....* Breadboard + Jumper Wires
+* Arduino Uno/Nano
+* HC-SR04 Ultrasonic Sensor
+* Active Buzzer / LED
+* DHT11 Temperature & Humidity Sensor
+* Breadboard + Jumper Wires
